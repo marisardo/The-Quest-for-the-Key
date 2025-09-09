@@ -1,0 +1,1804 @@
+fileFormatVersion: 2
+guid: ffc9ed9efa81613428e3c4240c0ac9ce
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_0
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 498
+        width: 105
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88167bae98b12d0459c2dc39e868b675
+      internalID: 1625589782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 484
+        width: 42
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424264bb9f64790479f29107e465085f
+      internalID: -1200502648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 483
+        width: 44
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc4fff90ad993044a7c89f759201b82
+      internalID: 624398902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_3
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 195
+        width: 147
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9fdb89974e80148a1fa7fce2a64c61
+      internalID: -1750763132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_4
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 467
+        width: 167
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f71890eea95934e95e519eafd62347
+      internalID: -157188718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 579
+        width: 90
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc54fbb7b7186e4292f6067e4afb2d2
+      internalID: -2039878579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 547
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deae61027ad5c254f9687e50f26dea92
+      internalID: -873066854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_7
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 547
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec131de1188aba49814b26ee25646fd
+      internalID: 1536140079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_8
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 547
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b10a92d5c63a6442ae7ce9c6d0f2a33
+      internalID: 147957281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_9
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 547
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9916752ea634a674084e9e226a413fad
+      internalID: -1354434015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 547
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23311b131d7e924a91ec2bd59eb6a61
+      internalID: -1936149449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 387
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81fc77f249baf54483216fd67306689
+      internalID: -1564079745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_14
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 547
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5efbcfed5e091c546aa7ba4b8ebc84a4
+      internalID: 1770295746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_17
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 547
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3496d685ebea745a1aa59c9a16b7fc
+      internalID: 28919821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_18
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 483
+        width: 43
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec7a3819a1a35e41a5ab986d4c09992
+      internalID: -1652974326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_21
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 483
+        width: 43
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088c8bf08c4852a48a8e8ef18ff1ba3a
+      internalID: -176391432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_22
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 483
+        width: 44
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b16d3f63e763d4b95ce2809a69ba2a
+      internalID: -2071364401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_27
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 195
+        width: 153
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b907e49b78e4d7345bb1728d258fe956
+      internalID: -926182853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_28
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 339
+        width: 149
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b940cc91bc00de42bdd230739aaacdc
+      internalID: 2105401006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 483
+        width: 96
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637e3cbc9ce6b5649b9f6be59154538a
+      internalID: 571244435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_32
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 483
+        width: 96
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22704216570f7544968c8bdf457e1a3
+      internalID: -587830994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_29
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 483
+        width: 128
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93778f48205dbf949941a6aa51a3286d
+      internalID: 172250031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509af5e2ad0a83247be97a9d867ed6f7
+      internalID: 484685600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee000d0373f9c7f488def2b9d05705c2
+      internalID: 1493182188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_37
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aebf97346c4d1a49a54a6e2ce3db128
+      internalID: 466356608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_38
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edfe46750fb70ec4eb31977c3307b902
+      internalID: 781142963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_39
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 419
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49255e6dca9c1d74199b6e5ce2a79364
+      internalID: 671392875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_40
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd65ac609d1cba48b270c156d9486cc
+      internalID: -1159203514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_41
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 419
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24fcdbfe8fad13c47946d12a60db64a6
+      internalID: -2098186417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_45
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 419
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3019f467b2fb6a4b98b9927362213f3
+      internalID: 1152472439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84744a1039637b3418cb3be6644f2a9c
+      internalID: -458531680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b64b8e92c0ed6148a5cd52deaa4aa0f
+      internalID: 1824159764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c36c0850f4dde478d014f7b98b700a
+      internalID: 1972932599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_53
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9d9df324eeaf145ad52ea9bf24ec1f
+      internalID: 410827240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 355
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1266c2b0d4cd12548a2739b62ff54b35
+      internalID: -791601830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_56
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c7782cb01538b4489714554334ea45
+      internalID: 1186634626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_57
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 387
+        width: 38
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04fa1c0407c991b48b9477e8e988f784
+      internalID: -2041000010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_58
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 387
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffaf796461e5ed49b7b1cb2a5fe3709
+      internalID: 386436907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_59
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 387
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81dd59830f4588e43be779f64c37eb7d
+      internalID: -1438118501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_60
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 387
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc58fcb984b4bbd40a6f17df93f21c93
+      internalID: 1751542426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_55
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 355
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c79c2a0cc9bd74fb5a49d154e1cbf0
+      internalID: -32412600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_62
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 355
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f72c4c7a430cb3447b2b903cffa3db1d
+      internalID: -683288893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29537420f8ad28548be010ea6ddc308f
+      internalID: 918865555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_67
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 291
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25f5978ea94b2f41a97e28bd03e0f70
+      internalID: -238754511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_68
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 291
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997486c0955641441b3e0566278bccb7
+      internalID: 1562540491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_69
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 291
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d05d42b7fc9e9b4cb5212293ed0f855
+      internalID: -1743011978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_70
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 291
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b079a8211a6c4439c53fdcfae78f5c
+      internalID: -1747057736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_71
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 291
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5a4e9212b704643817a03592d04192
+      internalID: -626030024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_72
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 291
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bdc81ae67b162f40bb4b50fff59073b
+      internalID: -1882735024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_73
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 323
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3852bc75fa1da043928db622861bf72
+      internalID: 1682498492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 227
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e0fa28ef59a4a458b46b454ebd91ef
+      internalID: -65362172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_83
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 227
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd6001f9fa21f44da4d6e497093cb26
+      internalID: 1171943226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_84
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 227
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c1707a1e8ae854299b5d66885f9e6c
+      internalID: -259944895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_85
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 227
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484514725651ef04f9a87984d96062de
+      internalID: -56587769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_86
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 259
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9351757399433c4c89be7581d225ec7
+      internalID: 298811597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_87
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 99
+        width: 64
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fedff82fe4600e24fa544745861dc529
+      internalID: 564978310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_89
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 227
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941f27d43a1470d468c56d56ad8ddbdf
+      internalID: -1179596574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_90
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 227
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25ab76d077427d84593a4b6b81963073
+      internalID: 714214820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 163
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96826b74c6ea7884086fa2235d1e324b
+      internalID: -1873211020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_101
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 163
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ca0d944a91ea5449c7a2f1bf5c88a9
+      internalID: 948849425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_102
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 163
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80525dc8dc5e2414eb1801c0bed99d98
+      internalID: 265575608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_103
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 163
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be341033b2bc04429e853f53b40b666
+      internalID: -1631418390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 163
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9eac71daa02c9b4ea9b6e166f99ba9e
+      internalID: 1591900837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_108
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 163
+        width: 63
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc0b532147397d46ac88e5057d41c1a
+      internalID: 2046575699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_109
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 163
+        width: 57
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f995cf30e500ac94683b285afb8ad323
+      internalID: -1236531300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 25
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b1ea93743ec6741acb71251697f571
+      internalID: 1003688044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_117
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 36
+        width: 30
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bacd544b41c900346b6f55ce5fe3c5bf
+      internalID: -763806912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_118
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 99
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3acf78636e0435b468f027de3794d726
+      internalID: -442022820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_119
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 99
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131dbc94b84c54341bdb09c52d5c0f85
+      internalID: 127318097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_121
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 99
+        width: 64
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62459ecca168002488ab05a7d6e0369d
+      internalID: -2072118383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_122
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 67
+        width: 154
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9db120dc9a81d4581d779ebe6b522b
+      internalID: -1434741148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_125
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 35
+        width: 27
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39025d104732b5a4fb56af8ef7d25b5b
+      internalID: 99224775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ancient_Egyptian_TILESET_127
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 35
+        width: 33
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a400a263fd4ec488a7a9b1e6fb4922
+      internalID: -62952386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Ancient_Egyptian_TILESET_0: 1625589782
+      Ancient_Egyptian_TILESET_1: -1200502648
+      Ancient_Egyptian_TILESET_10: -1936149449
+      Ancient_Egyptian_TILESET_100: -1873211020
+      Ancient_Egyptian_TILESET_101: 948849425
+      Ancient_Egyptian_TILESET_102: 265575608
+      Ancient_Egyptian_TILESET_103: -1631418390
+      Ancient_Egyptian_TILESET_104: 1591900837
+      Ancient_Egyptian_TILESET_105: -417342011
+      Ancient_Egyptian_TILESET_106: 855190887
+      Ancient_Egyptian_TILESET_107: 2142512993
+      Ancient_Egyptian_TILESET_108: 2046575699
+      Ancient_Egyptian_TILESET_109: -1236531300
+      Ancient_Egyptian_TILESET_11: -1564079745
+      Ancient_Egyptian_TILESET_110: -2048840680
+      Ancient_Egyptian_TILESET_111: 1943269966
+      Ancient_Egyptian_TILESET_112: -532538234
+      Ancient_Egyptian_TILESET_113: -591695921
+      Ancient_Egyptian_TILESET_114: 1748815076
+      Ancient_Egyptian_TILESET_115: 1673815312
+      Ancient_Egyptian_TILESET_116: 1003688044
+      Ancient_Egyptian_TILESET_117: -763806912
+      Ancient_Egyptian_TILESET_118: -442022820
+      Ancient_Egyptian_TILESET_119: 127318097
+      Ancient_Egyptian_TILESET_12: 897543971
+      Ancient_Egyptian_TILESET_120: -791819056
+      Ancient_Egyptian_TILESET_121: -2072118383
+      Ancient_Egyptian_TILESET_122: -1434741148
+      Ancient_Egyptian_TILESET_123: 950427789
+      Ancient_Egyptian_TILESET_124: 384421772
+      Ancient_Egyptian_TILESET_125: 99224775
+      Ancient_Egyptian_TILESET_126: -667370604
+      Ancient_Egyptian_TILESET_127: -62952386
+      Ancient_Egyptian_TILESET_128: 771600231
+      Ancient_Egyptian_TILESET_129: -196339003
+      Ancient_Egyptian_TILESET_13: 2023793095
+      Ancient_Egyptian_TILESET_130: 328793702
+      Ancient_Egyptian_TILESET_14: 1770295746
+      Ancient_Egyptian_TILESET_15: 1453517271
+      Ancient_Egyptian_TILESET_16: 464603648
+      Ancient_Egyptian_TILESET_17: 28919821
+      Ancient_Egyptian_TILESET_18: -1652974326
+      Ancient_Egyptian_TILESET_19: 1570078564
+      Ancient_Egyptian_TILESET_2: 624398902
+      Ancient_Egyptian_TILESET_20: -1069066057
+      Ancient_Egyptian_TILESET_21: -176391432
+      Ancient_Egyptian_TILESET_22: -2071364401
+      Ancient_Egyptian_TILESET_23: 1764637850
+      Ancient_Egyptian_TILESET_24: 321894314
+      Ancient_Egyptian_TILESET_25: 1653604413
+      Ancient_Egyptian_TILESET_26: 1520875366
+      Ancient_Egyptian_TILESET_27: -926182853
+      Ancient_Egyptian_TILESET_28: 2105401006
+      Ancient_Egyptian_TILESET_29: 172250031
+      Ancient_Egyptian_TILESET_3: -1750763132
+      Ancient_Egyptian_TILESET_30: 571244435
+      Ancient_Egyptian_TILESET_31: 131685122
+      Ancient_Egyptian_TILESET_32: -587830994
+      Ancient_Egyptian_TILESET_33: 1686769583
+      Ancient_Egyptian_TILESET_34: -449483693
+      Ancient_Egyptian_TILESET_35: 484685600
+      Ancient_Egyptian_TILESET_36: 1493182188
+      Ancient_Egyptian_TILESET_37: 466356608
+      Ancient_Egyptian_TILESET_38: 781142963
+      Ancient_Egyptian_TILESET_39: 671392875
+      Ancient_Egyptian_TILESET_4: -157188718
+      Ancient_Egyptian_TILESET_40: -1159203514
+      Ancient_Egyptian_TILESET_41: -2098186417
+      Ancient_Egyptian_TILESET_42: -351488716
+      Ancient_Egyptian_TILESET_43: 194888521
+      Ancient_Egyptian_TILESET_44: 24898242
+      Ancient_Egyptian_TILESET_45: 1152472439
+      Ancient_Egyptian_TILESET_46: 361944458
+      Ancient_Egyptian_TILESET_47: -664361064
+      Ancient_Egyptian_TILESET_48: 351713186
+      Ancient_Egyptian_TILESET_49: 898411730
+      Ancient_Egyptian_TILESET_5: -2039878579
+      Ancient_Egyptian_TILESET_50: -458531680
+      Ancient_Egyptian_TILESET_51: 1824159764
+      Ancient_Egyptian_TILESET_52: 1972932599
+      Ancient_Egyptian_TILESET_53: 410827240
+      Ancient_Egyptian_TILESET_54: -791601830
+      Ancient_Egyptian_TILESET_55: -32412600
+      Ancient_Egyptian_TILESET_56: 1186634626
+      Ancient_Egyptian_TILESET_57: -2041000010
+      Ancient_Egyptian_TILESET_58: 386436907
+      Ancient_Egyptian_TILESET_59: -1438118501
+      Ancient_Egyptian_TILESET_6: -873066854
+      Ancient_Egyptian_TILESET_60: 1751542426
+      Ancient_Egyptian_TILESET_61: 1249870341
+      Ancient_Egyptian_TILESET_62: -683288893
+      Ancient_Egyptian_TILESET_63: 1855032376
+      Ancient_Egyptian_TILESET_64: 541546803
+      Ancient_Egyptian_TILESET_65: -484940566
+      Ancient_Egyptian_TILESET_66: 918865555
+      Ancient_Egyptian_TILESET_67: -238754511
+      Ancient_Egyptian_TILESET_68: 1562540491
+      Ancient_Egyptian_TILESET_69: -1743011978
+      Ancient_Egyptian_TILESET_7: 1536140079
+      Ancient_Egyptian_TILESET_70: -1747057736
+      Ancient_Egyptian_TILESET_71: -626030024
+      Ancient_Egyptian_TILESET_72: -1882735024
+      Ancient_Egyptian_TILESET_73: 1682498492
+      Ancient_Egyptian_TILESET_74: 1467415529
+      Ancient_Egyptian_TILESET_75: -1411070562
+      Ancient_Egyptian_TILESET_76: 1507934354
+      Ancient_Egyptian_TILESET_77: 1943876949
+      Ancient_Egyptian_TILESET_78: 785123014
+      Ancient_Egyptian_TILESET_79: -1684547209
+      Ancient_Egyptian_TILESET_8: 147957281
+      Ancient_Egyptian_TILESET_80: 305642106
+      Ancient_Egyptian_TILESET_81: -2029808510
+      Ancient_Egyptian_TILESET_82: -65362172
+      Ancient_Egyptian_TILESET_83: 1171943226
+      Ancient_Egyptian_TILESET_84: -259944895
+      Ancient_Egyptian_TILESET_85: -56587769
+      Ancient_Egyptian_TILESET_86: 298811597
+      Ancient_Egyptian_TILESET_87: 564978310
+      Ancient_Egyptian_TILESET_88: 399249232
+      Ancient_Egyptian_TILESET_89: -1179596574
+      Ancient_Egyptian_TILESET_9: -1354434015
+      Ancient_Egyptian_TILESET_90: 714214820
+      Ancient_Egyptian_TILESET_91: 832011607
+      Ancient_Egyptian_TILESET_92: 939249338
+      Ancient_Egyptian_TILESET_93: -608478876
+      Ancient_Egyptian_TILESET_94: -412228273
+      Ancient_Egyptian_TILESET_95: -360861921
+      Ancient_Egyptian_TILESET_96: 107727273
+      Ancient_Egyptian_TILESET_97: -215356952
+      Ancient_Egyptian_TILESET_98: 851667457
+      Ancient_Egyptian_TILESET_99: 2127431720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
